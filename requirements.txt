@@ -1,0 +1,7 @@
+paho-mqtt
+influxdb-client
+PyYAML
+python-dotenv
+streamlit
+pandas
+plotly

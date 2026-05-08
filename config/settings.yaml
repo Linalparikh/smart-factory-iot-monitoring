@@ -1,0 +1,31 @@
+simulation:
+  interval_seconds: 2
+  machine_count: 3
+
+mqtt:
+  broker_host: localhost
+  broker_port: 1883
+  topic: factory/machines/telemetry
+  client_id_prefix: factory_simulator
+
+machines:
+  - id: M01
+    type: motor
+    zone: A
+    base_temp: 70
+    base_vibration: 0.3
+    base_power: 8
+
+  - id: M02
+    type: pump
+    zone: B
+    base_temp: 65
+    base_vibration: 0.25
+    base_power: 6
+
+  - id: M03
+    type: conveyor
+    zone: C
+    base_temp: 60
+    base_vibration: 0.2
+    base_power: 5
